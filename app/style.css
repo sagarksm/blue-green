@@ -1,0 +1,15 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:#2ecc71;
+    color:white;
+}
+
+.container{
+    text-align:center;
+    margin-top:200px;
+}
+
+h1{
+    font-size:60px;
+}

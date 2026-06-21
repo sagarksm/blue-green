@@ -1,0 +1,3 @@
+FROM nginx:latest
+COPY index.hml /usr/share/nginx/html/
+COPY style.css /usr/share/nginx/hml/
